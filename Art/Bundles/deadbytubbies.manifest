@@ -1,0 +1,60 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.81f1
+CRC: 3488440044
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 73d007f248277100bf48ef410947de72
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 34084091d7f112292e0f1854ceb41dcf
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 4be8e62238c9004591ca395cf55861c0
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/DBT/Materials/AuraLens.mat
+- Assets/DBT/Prefabs/deadbytubbies.exit_gate.prefab
+- Assets/DBT/Prefabs/deadbytubbies.locker.prefab
+- Assets/DBT/Prefabs/deadbytubbies.pallet.prefab
+- Assets/DBT/Prefabs/deadbytubbies.totem.prefab
+- Assets/DBT/Prefabs/deadbytubbies.exit_switch.prefab
+- Assets/DBT/Prefabs/deadbytubbies.chest.prefab
+- Assets/DBT/Prefabs/deadbytubbies.killer_tinky_weapon.prefab
+- Assets/DBT/Prefabs/deadbytubbies.exit_lights.prefab
+- Assets/DBT/Prefabs/deadbytubbies.hook_entity.prefab
+- Assets/DBT/Prefabs/deadbytubbies.window.prefab
+- Assets/DBT/Prefabs/deadbytubbies.generator.prefab
+- Assets/DBT/Prefabs/deadbytubbies.killer_predator_cannon.prefab
+- Assets/DBT/Prefabs/deadbytubbies.killer_predator_weapon.prefab
+- Assets/DBT/Prefabs/deadbytubbies.generator_light.prefab
+- Assets/DBT/Prefabs/deadbytubbies.killer_tinky.prefab
+- Assets/DBT/Materials/Aura.mat
+- Assets/DBT/Prefabs/deadbytubbies.killer_predator.prefab
+- Assets/DBT/Prefabs/deadbytubbies.hook.prefab
+- Assets/DBT/Prefabs/deadbytubbies.hatch.prefab
+Dependencies: []

@@ -1,0 +1,291 @@
+{
+  "models": [
+    {
+      "id": "deadbytubbies.generator",
+      "triangles": 2676,
+      "size": [
+        1.261,
+        1.1,
+        0.792
+      ],
+      "parts": [
+        "Body",
+        "StatusLamps"
+      ],
+      "sockets": [
+        "WorkLight"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.generator_light",
+      "triangles": 890,
+      "size": [
+        0.344,
+        2.99,
+        0.531
+      ],
+      "parts": [
+        "Body",
+        "FloodLens"
+      ],
+      "sockets": [
+        "LightOrigin"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.hook",
+      "triangles": 2004,
+      "size": [
+        0.381,
+        2.997,
+        1.03
+      ],
+      "parts": [
+        "Body",
+        "HookBarb"
+      ],
+      "sockets": [
+        "Victim"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.hook_entity",
+      "triangles": 2086,
+      "size": [
+        2.859,
+        2.543,
+        2.882
+      ],
+      "parts": [
+        "Body"
+      ],
+      "sockets": [],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.exit_gate",
+      "triangles": 1908,
+      "size": [
+        4.5,
+        3.8,
+        0.843
+      ],
+      "parts": [
+        "Body",
+        "WarningLens",
+        "GateLeaf"
+      ],
+      "sockets": [
+        "GateLightOrigin"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.exit_switch",
+      "triangles": 722,
+      "size": [
+        0.565,
+        1.589,
+        0.465
+      ],
+      "parts": [
+        "Body",
+        "Lever"
+      ],
+      "sockets": [],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.exit_lights",
+      "triangles": 940,
+      "size": [
+        0.97,
+        0.272,
+        0.267
+      ],
+      "parts": [
+        "Body",
+        "Lamp_1",
+        "Lamp_2",
+        "Lamp_3"
+      ],
+      "sockets": [],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.pallet",
+      "triangles": 1576,
+      "size": [
+        1.209,
+        1.48,
+        0.182
+      ],
+      "parts": [
+        "Body"
+      ],
+      "sockets": [],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.window",
+      "triangles": 3280,
+      "size": [
+        2.5,
+        2.494,
+        0.395
+      ],
+      "parts": [
+        "Body"
+      ],
+      "sockets": [
+        "VaultCenter"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.locker",
+      "triangles": 1624,
+      "size": [
+        0.809,
+        2.014,
+        0.802
+      ],
+      "parts": [
+        "Body",
+        "LockerDoor"
+      ],
+      "sockets": [],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.totem",
+      "triangles": 1802,
+      "size": [
+        0.388,
+        0.588,
+        0.443
+      ],
+      "parts": [
+        "Body"
+      ],
+      "sockets": [],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.chest",
+      "triangles": 1756,
+      "size": [
+        1.01,
+        0.588,
+        0.695
+      ],
+      "parts": [
+        "Body",
+        "ChestLid"
+      ],
+      "sockets": [],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.hatch",
+      "triangles": 1894,
+      "size": [
+        1.2,
+        0.302,
+        1.2
+      ],
+      "parts": [
+        "Body",
+        "HatchLid"
+      ],
+      "sockets": [
+        "EscapeCenter"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.killer_tinky_weapon",
+      "triangles": 904,
+      "size": [
+        0.167,
+        0.803,
+        0.06
+      ],
+      "parts": [
+        "Body"
+      ],
+      "sockets": [
+        "Grip"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.killer_predator_weapon",
+      "triangles": 612,
+      "size": [
+        0.24,
+        0.566,
+        0.167
+      ],
+      "parts": [
+        "Body"
+      ],
+      "sockets": [
+        "Wrist"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.killer_predator_cannon",
+      "triangles": 1098,
+      "size": [
+        0.306,
+        0.406,
+        0.64
+      ],
+      "parts": [
+        "Body"
+      ],
+      "sockets": [
+        "Mount"
+      ],
+      "humanoid": false
+    },
+    {
+      "id": "deadbytubbies.killer_tinky",
+      "triangles": 4244,
+      "size": [
+        2.158,
+        2.317,
+        0.496
+      ],
+      "parts": [
+        "Suit"
+      ],
+      "sockets": [
+        "Grip_R"
+      ],
+      "humanoid": true
+    },
+    {
+      "id": "deadbytubbies.killer_predator",
+      "triangles": 4940,
+      "size": [
+        2.231,
+        2.178,
+        0.554
+      ],
+      "parts": [
+        "Hunter"
+      ],
+      "sockets": [
+        "Wrist_R",
+        "ShoulderMount_L"
+      ],
+      "humanoid": true
+    }
+  ]
+}

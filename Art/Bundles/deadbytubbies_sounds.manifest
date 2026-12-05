@@ -1,0 +1,97 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.81f1
+CRC: 1368486113
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6be7a97cc31fb388ac0b6bb8098e9f5d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9a2ca7bdbd1871f7131daf57de908e0c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 04dcd067c67e510b9ccba33134125d69
+HashAppended: 0
+ClassTypes:
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/DBT/Sounds/skillcheck_warn.wav
+- Assets/DBT/Sounds/killer_footstep.wav
+- Assets/DBT/Sounds/killer_swing.wav
+- Assets/DBT/Sounds/gate_power_on.wav
+- Assets/DBT/Sounds/all_gens_done.wav
+- Assets/DBT/Sounds/survivor_downed.wav
+- Assets/DBT/Sounds/round_start.wav
+- Assets/DBT/Sounds/survivor_hook_scream.wav
+- Assets/DBT/Sounds/survivor_bleedout.wav
+- Assets/DBT/Sounds/survivor_unhook_attempt.wav
+- Assets/DBT/Sounds/gen_regress_loop.wav
+- Assets/DBT/Sounds/hatch_loop.wav
+- Assets/DBT/Sounds/survivor_injured_groan.wav
+- Assets/DBT/Sounds/terror_layer_far.wav
+- Assets/DBT/Sounds/gen_explode.wav
+- Assets/DBT/Sounds/gen_complete.wav
+- Assets/DBT/Sounds/survivor_dying_groan.wav
+- Assets/DBT/Sounds/gate_open_loop.wav
+- Assets/DBT/Sounds/locker_search.wav
+- Assets/DBT/Sounds/gen_running_loop.wav
+- Assets/DBT/Sounds/locker_rush.wav
+- Assets/DBT/Sounds/heartbeat_mid.wav
+- Assets/DBT/Sounds/entity_sacrifice.wav
+- Assets/DBT/Sounds/ambience_random_stingers.wav
+- Assets/DBT/Sounds/round_end_survivors.wav
+- Assets/DBT/Sounds/heartbeat_close.wav
+- Assets/DBT/Sounds/hatch_jump.wav
+- Assets/DBT/Sounds/locker_enter.wav
+- Assets/DBT/Sounds/skillcheck_good.wav
+- Assets/DBT/Sounds/killer_hook_impale.wav
+- Assets/DBT/Sounds/entity_spikes.wav
+- Assets/DBT/Sounds/ambience_map.wav
+- Assets/DBT/Sounds/pallet_break.wav
+- Assets/DBT/Sounds/killer_miss.wav
+- Assets/DBT/Sounds/pallet_drop.wav
+- Assets/DBT/Sounds/survivor_breath_exhausted.wav
+- Assets/DBT/Sounds/skillcheck_great.wav
+- Assets/DBT/Sounds/hatch_close.wav
+- Assets/DBT/Sounds/hatch_open.wav
+- Assets/DBT/Sounds/gen_idle.wav
+- Assets/DBT/Sounds/killer_ability_plasma.wav
+- Assets/DBT/Sounds/killer_stun.wav
+- Assets/DBT/Sounds/survivor_heal_loop.wav
+- Assets/DBT/Sounds/survivor_wiggle.wav
+- Assets/DBT/Sounds/locker_exit.wav
+- Assets/DBT/Sounds/killer_breath.wav
+- Assets/DBT/Sounds/killer_drop.wav
+- Assets/DBT/Sounds/survivor_unhooked.wav
+- Assets/DBT/Sounds/survivor_crawl.wav
+- Assets/DBT/Sounds/survivor_sacrifice.wav
+- Assets/DBT/Sounds/skillcheck_fail.wav
+- Assets/DBT/Sounds/gen_sparks.wav
+- Assets/DBT/Sounds/heartbeat_far.wav
+- Assets/DBT/Sounds/killer_lullaby.wav
+- Assets/DBT/Sounds/survivor_escape.wav
+- Assets/DBT/Sounds/round_end_killer.wav
+- Assets/DBT/Sounds/gen_kick.wav
+- Assets/DBT/Sounds/survivor_footstep_run.wav
+- Assets/DBT/Sounds/killer_wipe.wav
+- Assets/DBT/Sounds/gate_opened.wav
+- Assets/DBT/Sounds/killer_hit.wav
+- Assets/DBT/Sounds/locker_grab.wav
+- Assets/DBT/Sounds/hook_break.wav
+- Assets/DBT/Sounds/ambience_crows.wav
+- Assets/DBT/Sounds/gen_repair_loop.wav
+- Assets/DBT/Sounds/killer_ability_teleport.wav
+- Assets/DBT/Sounds/pallet_vault.wav
+- Assets/DBT/Sounds/chase_music.wav
+- Assets/DBT/Sounds/killer_ability_cloak.wav
+- Assets/DBT/Sounds/pallet_kick.wav
+- Assets/DBT/Sounds/terror_layer_close.wav
+- Assets/DBT/Sounds/endgame_collapse_loop.wav
+- Assets/DBT/Sounds/survivor_hook_struggle.wav
+- Assets/DBT/Sounds/hook_idle.wav
+- Assets/DBT/Sounds/noise_notify.wav
+- Assets/DBT/Sounds/survivor_hit.wav
+- Assets/DBT/Sounds/killer_pickup.wav
+Dependencies: []
