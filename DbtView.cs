@@ -39,6 +39,8 @@ internal sealed class DbtView
     private const float SpectatorDistance = 4f;
     private float _nextAttack;
     private float _nextSelfKill;
+    private float _nextRagdollCameras;
+    private float _bodyOffSince = -1f;
     private bool _holding;
     private bool _latched;
     private readonly HashSet<Renderer> _hiddenGear = new();
@@ -335,8 +337,11 @@ internal sealed class DbtView
 
             _dropBase = null;
             Unfreeze();
+            Recover(avatar, body);
             return;
         }
+
+        _bodyOffSince = -1f;
 
         _dropBase = _glueBase;
 
@@ -480,6 +485,32 @@ internal sealed class DbtView
         }
 
         return origin + Vector3.up * 0.05f;
+    }
+
+    // Outside lockers, carries, hooks, vaults and hatch dives nothing in the mode should hold the player's body. A
+    // character controller left disabled there (switched off while the mode froze another body, or by the game)
+    // leaves the player unable to walk, so it is switched back on after half a second.
+    private void Recover(PlayerNetworkController avatar, CharacterController body)
+    {
+        if (!avatar || !body || body.enabled || Phase != DbtPhase.Playing || MyStatus is not (DbtStatus.Healthy or DbtStatus.Injured or DbtStatus.Downed))
+        {
+            _bodyOffSince = -1f;
+            return;
+        }
+
+        if (_bodyOffSince < 0f)
+        {
+            _bodyOffSince = Time.time;
+            return;
+        }
+
+        if (Time.time - _bodyOffSince >= 0.5f)
+        {
+            _bodyOffSince = -1f;
+            body.enabled = true;
+            GameAccess.ResetFall(avatar);
+            MelonLoader.MelonLogger.Msg("Dead By Tubbies: re-enabled a character controller that was left off.");
+        }
     }
 
     private void Unfreeze()
@@ -1095,10 +1126,13 @@ internal sealed class DbtView
         if (_spectator && _spectator.enabled != active)
         {
             _spectator.enabled = active;
+            _nextRagdollCameras = 0f;
         }
 
-        if (active)
+        if (active && Time.unscaledTime >= _nextRagdollCameras)
         {
+            // Ragdoll cameras only appear when someone dies; a scene-wide search every frame cost FPS while spectating.
+            _nextRagdollCameras = Time.unscaledTime + 0.5f;
             foreach (Object found in Object.FindObjectsOfType(Il2CppType.Of<RagdollController>()))
             {
                 RagdollController ragdoll = found.TryCast<RagdollController>();
